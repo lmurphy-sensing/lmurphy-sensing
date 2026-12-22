@@ -1,0 +1,9 @@
+# Numerical computing and signal processing
+numpy
+
+# Data visualization
+matplotlib
+
+# Interactive notebook environment
+jupyter
+ipykernel
