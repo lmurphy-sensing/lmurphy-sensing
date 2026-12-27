@@ -37,7 +37,7 @@ This GitHub serves as a growing collection of my technical projects, computation
 
 ## Connect with Me 🌐
 
-- 🌎 [Professional Website](https://www.lezlymurphy.com)
+- 🌎 [Website](https://www.lezlymurphy.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/lezly-murphy)
 
 ---
